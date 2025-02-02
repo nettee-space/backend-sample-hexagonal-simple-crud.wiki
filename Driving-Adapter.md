@@ -109,7 +109,7 @@ class BoardQueryApiTest(
     - 가독성을 위해 대괄호[]를 이용한 테스트 케이스명 기능 정의
     - 설정 코드(Mock 설정 등)를 테스트 실행 코드 아래 배치하여 가독성 향상
 
-# 회고
+# 💭 회고
 
 <details>
   <summary>@shin-jingyu</summary>
