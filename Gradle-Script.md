@@ -68,7 +68,7 @@ Java, 스프링부트는 설명을 생략합니다.
   ```
 
   </details>
-- <details open><summary>Flyway Database PostgreSQL<sup><a href="#ref-2-description">[2]</a></sup></summary>
+- <details open><summary>Flyway Database PostgreSQL<sup><a id="ref-2-content" href="#ref-2-description">[2]</a></sup></summary>
   
   ```kotlin
   implementation("org.flywaydb:flyway-database-postgresql")
