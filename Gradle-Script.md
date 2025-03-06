@@ -133,9 +133,6 @@ testImplementation("io.kotest.extensions:kotest-extensions-spring:1.1.3")
 
 - 코틀린 테스트 디렉터리를 classpath에 추가합니다.
 
-<details>
-  <summary><b>See Scripts</b></summary>
-
 ```kotlin
 kotlin {
     sourceSets {
@@ -145,8 +142,6 @@ kotlin {
     }
 }
 ```
-
-</details>
 
 ### Kotlin Compile
 
