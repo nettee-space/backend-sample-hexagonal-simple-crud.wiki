@@ -24,11 +24,6 @@ Driven Adapter(Query)의 코드 구현과 테스트 구현을 각각 분리하�
   </tbody>
 </table>
 
-## Driven Adapter(Query)
-
-코드관련 내용 작성예정.
-
-
 
 ## 테스트 코드
 
